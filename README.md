@@ -60,7 +60,7 @@ const SITE = {
   ],
   whatsapp: '919495058099',   // country code + number, digits only, no + or spaces
   email: 'enquiry@nexapalakkad.in',
-  hours: '7:30 AM – 9:30 PM · All days',
+  hours: '9:00 AM – 6:00 PM · All days',
   rating: { score: 4.7, outOf: 5, count: null, url: '<google maps link>' },
   showroom: { /* name, address, coordinates, map links */ },
 };
@@ -196,8 +196,8 @@ stylesheet and swap the `<script>` for a `<link>`; no markup needs to change.
 - [ ] **Confirm both phone numbers**, and check the WhatsApp one is a mobile that the showroom
       actually monitors. (The Google listing shows a third number, 095676 74434, which is not
       used here.)
-- [ ] **Confirm the opening hours.** `7:30 AM – 9:30 PM` comes from the Google listing, but only
-      Saturday's row was readable — check the other six days match.
+- [x] ~~Confirm the opening hours.~~ Confirmed by the showroom as **9:00 AM – 6:00 PM, all days**.
+      Note the Google listing still advertises different hours — worth correcting there too.
 - [ ] Set up `enquiry@nexapalakkad.in`, or change it in `SITE.email`.
 - [ ] Swap `SHOWROOM_PHOTOS` for in-house photography (see the note above).
 - [ ] Point the footer's Facebook / Instagram / YouTube links at the real accounts — they're `#`

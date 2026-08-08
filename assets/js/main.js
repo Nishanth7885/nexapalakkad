@@ -21,7 +21,7 @@ const SITE = {
   whatsapp: '919495058099',        // country code + number, digits only
   email: 'enquiry@nexapalakkad.in',
 
-  hours: '7:30 AM – 9:30 PM · All days',
+  hours: '9:00 AM – 6:00 PM · All days',
 
   // From the showroom's Google listing. `count` is null because the listing
   // doesn't publish a review total — the UI omits it rather than inventing one.
