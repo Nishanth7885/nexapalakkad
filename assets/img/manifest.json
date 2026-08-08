@@ -1,0 +1,79 @@
+{
+  "cars": {
+    "e-vitara": {
+      "file": "assets/img/cars/e-vitara.png",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:eee483e3-af04-4551-9d42-9d1c9d94a077/as/evitara-updated-31-3-desktop_image.png?width=2000",
+      "width": 2000
+    },
+    "grand-vitara": {
+      "file": "assets/img/cars/grand-vitara.png",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d6af5c31-5c6d-44f9-88a6-9cc198ac6138/as/AR_SN_MARUTT_NEXA-GRAND-VITARA-HYBRID_FRONT-3-4TH-POWERTRAIN_FLIPPED_V1.png?width=2000",
+      "width": 2000
+    },
+    "fronx": {
+      "file": "assets/img/cars/fronx.png",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:cbaaf7a8-eef9-4137-9e91-8e914f6ba4f2/as/fronx_fold_Desktop_Image.png?width=2000",
+      "width": 2000
+    },
+    "jimny": {
+      "file": "assets/img/cars/jimny.png",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:5716197a-a15e-424a-ad05-52b52dada745/as/JIMNY_fold_desktop_image.png?width=2000",
+      "width": 2000
+    },
+    "baleno": {
+      "file": "assets/img/cars/baleno.png",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d1f6c965-1ce7-46c9-b3d5-46cac019f825/as/Baleno_Fold_Desktop_Image.png?width=2000",
+      "width": 2000
+    },
+    "xl6": {
+      "file": "assets/img/cars/xl6.png",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:f4a1c81c-8c3a-4a7b-94d3-d407e2d86ac5/as/XL6_Banner_Image_Desktop.png?width=2000",
+      "width": 2000
+    },
+    "invicto": {
+      "file": "assets/img/cars/invicto.png",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:93db3aba-c00e-45a0-b973-12cfe59f25d9/as/Invicto_Banner_Image.png?width=2000",
+      "width": 2000
+    }
+  },
+  "hero": [
+    {
+      "file": "assets/img/hero/hero-1.png",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:eee483e3-af04-4551-9d42-9d1c9d94a077/as/evitara-updated-31-3-desktop_image.png?width=2560"
+    },
+    {
+      "file": "assets/img/hero/hero-2.webp",
+      "source": "https://imgd.aeplcdn.com/1920x1080/n/cw/ec/123185/grand-vitara-exterior-right-front-three-quarter-3.jpeg?isig=0&q=80"
+    },
+    {
+      "file": "assets/img/hero/hero-3.jpg",
+      "source": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:69291d79-87dd-4318-9587-c32106b8a600/as/Suzuki_India_Erciyes3064-copy-(1).jpg?width=2560",
+      "note": "Official NEXA e VITARA location shot. Also used in the NEXA Experience section."
+    }
+  ],
+  "showroom": {
+    "note": "Photographs of the premises. Not the dealership's own copyright — user-contributed (Google Maps) and landlord-published (orchidmall.in). Replace with in-house photography when available.",
+    "photos": [
+      {
+        "file": "assets/img/showroom/showroom-1.jpg",
+        "source": "Google Maps user-contributed photo of the NEXA Palakkad listing",
+        "shows": "Showroom frontage with MARUTI SUZUKI and NEXA signage, ICICI Bank above"
+      },
+      {
+        "file": "assets/img/showroom/showroom-2.jpg",
+        "source": "https://orchidmall.in/wp-content/uploads/2024/07/IMG-20230206-WA0016.jpg",
+        "shows": "Front elevation in daylight"
+      },
+      {
+        "file": "assets/img/showroom/showroom-3.jpg",
+        "source": "https://orchidmall.in/wp-content/uploads/2024/07/IMG-20230206-WA0013.jpg",
+        "shows": "The building seen from the highway"
+      },
+      {
+        "file": "assets/img/showroom/showroom-4.jpg",
+        "source": "Google Maps user-contributed photo of the NEXA Palakkad listing",
+        "shows": "Entrance close-up. Downloaded but not used on the page — portrait crop and cluttered foreground."
+      }
+    ]
+  }
+}
